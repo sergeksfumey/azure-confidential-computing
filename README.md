@@ -182,6 +182,7 @@ All cryptographic operations externalised to Azure Key Vault with Managed Identi
 
 ## Repository Structure
 
+```
 azure-confidential-computing/
 ├── terraform/
 │   ├── modules/
@@ -201,7 +202,8 @@ azure-confidential-computing/
 │   ├── architecture.md
 │   └── compliance-mapping.md
 └── pipelines/
-└── azure-pipelines.yml
+    └── azure-pipelines.yml
+```
 
 ---
 
