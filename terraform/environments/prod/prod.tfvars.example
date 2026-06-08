@@ -1,0 +1,9 @@
+# Copy to prod.tfvars — DO NOT commit prod.tfvars to version control
+
+resource_group_name        = "rg-confidential-computing-prod"
+location                   = "westeurope"
+key_vault_name             = "<globally-unique-kv-name>"
+log_analytics_workspace_id = "<log-analytics-workspace-id>"
+admin_username             = "azureadmin"
+ssh_public_key             = "<your-ssh-public-key>"
+nic_id                     = "<network-interface-id>"
